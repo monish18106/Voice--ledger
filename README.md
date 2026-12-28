@@ -1,6 +1,6 @@
 # VoiceLedger AI
 
-**AI-Powered Voice ERP System** — Upload audio recordings of business conversations, and let AI automatically create orders, register customers, manage inventory, and run your entire back-office..
+**AI-Powered Voice ERP System** — Upload audio recordings of business conversations, and let AI automatically create orders, register customers, manage inventory, and run your entire back-office...
 
 VoiceLedger AI is a full-stack ERP application that converts spoken business conversations into structured database records. Upload an audio file, the system transcribes it via **Sarvam AI**, extracts business intent using **Groq LLM**, and executes the corresponding ERP operation — all automatically. Business owners can also query their data using natural language through the **Owner AI Assistant**.
 
